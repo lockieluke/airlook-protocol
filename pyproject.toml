@@ -1,0 +1,16 @@
+[project]
+name = "airlook-protocol"
+version = "0.1.0"
+description = "AIR-Look WiFi Ear Camera Protocol Client"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "opencv-python",
+]
+
+[project.scripts]
+airlook = "src.client:main"
+
+[tool.uv]
+package = true
