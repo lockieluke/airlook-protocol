@@ -1,5 +1,12 @@
 # AIR-Look Protocol
 
+I vibecoded this with an agent without any manual intervention and intention of learning exactly how it works internally as I just wanted to clean my ears without using the Chinese app that this ear cleaner comes with.
+This is not an accurate representation of my ability to craft software.
+
+I did manually use Wireshark to sniff the traffic going between my jailbroken iPhone 7 and the ear cleaner so I can give that to an agent to reverse engineer based on the traffic captured.
+
+I used GLM 5.1 and Kimi K2.6 for this.
+
 WiFi Ear Camera Protocol Client for Enjoy-866 device (MoLink TX816).
 [Ear Wax Removal Kit Amazon Listing](https://amzn.eu/d/fW7UVjt)
 
